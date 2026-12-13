@@ -1,0 +1,83 @@
+:root {
+	font:
+		16px / 1.5 system-ui,
+		sans-serif;
+	background: #f6f7f5;
+	color: #182022;
+}
+main {
+	max-width: 1000px;
+	margin: 28px auto;
+	padding: 0 20px;
+}
+header {
+	border-top: 12px solid #e6ba35;
+	border-bottom: 3px solid #182022;
+}
+header span {
+	font-family: monospace;
+}
+h1 {
+	font-size: clamp(54px, 9vw, 100px);
+	letter-spacing: -0.08em;
+	line-height: 1;
+	margin: 10px 0;
+}
+section {
+	border-bottom: 1px solid #9fa9a7;
+	padding: 15px 0;
+}
+h2 {
+	font-size: 1.35rem;
+	margin: 5px 0;
+}
+button,
+input {
+	font: inherit;
+}
+button {
+	background: #e6ba35;
+	border: 1px solid #302d18;
+	padding: 7px 12px;
+	cursor: pointer;
+}
+label {
+	display: inline-block;
+	margin: 4px 12px 4px 0;
+}
+input[type="number"] {
+	width: 60px;
+}
+input[type="file"] {
+	max-width: 210px;
+}
+pre {
+	overflow: auto;
+	background: #20282b;
+	color: #faf8ec;
+	padding: 12px;
+}
+.scroll {
+	overflow: auto;
+}
+table {
+	border-collapse: collapse;
+	font-variant-numeric: tabular-nums;
+	width: 100%;
+}
+td,
+th {
+	border-bottom: 1px solid #aeb8b5;
+	padding: 8px;
+	text-align: right;
+}
+td:first-child,
+th:first-child {
+	text-align: left;
+}
+a {
+	color: #345c60;
+}
+#status {
+	color: #3e5751;
+}
